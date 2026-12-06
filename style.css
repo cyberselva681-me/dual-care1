@@ -476,3 +476,7 @@ dialog:modal { position: fixed; z-index: 100; }
 .showcase .page-h2 { margin-bottom: 12px; }
 @media (max-width: 800px) { .showcase { grid-template-columns: 1fr; } }
 @media (prefers-reduced-motion: reduce) { .vcard { animation: none !important; } }
+
+/* ---- Image fixes ---- */
+.two-img { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+.two-img img { width: 100%; height: 100%; min-height: 240px; object-fit: cover; border-radius: 20px; display: block; }
