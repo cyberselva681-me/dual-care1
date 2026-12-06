@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#173c2b" />
+  <meta name="description" content="Dual Care: symptom check with an OTC track and an Ayurvedic track, triage status, and trend insights." />
+  <title>Dual Care — Self-care guidance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body data-view="home">
+
+  <!-- Floating pill navigation -->
+  <header class="floatnav" id="floatnav">
+    <button class="brand" data-view="home" aria-label="Dual Care home">
+      <span class="brand-mark">✚</span><span class="name">Dual<b>Care</b></span>
+    </button>
+    <nav class="nav" id="nav" aria-label="Main">
+      <button data-view="home" class="active">Home</button>
+      <button data-view="features">Features</button>
+      <button data-view="check">Check</button>
+      <button data-view="insights">Insights</button>
+      <button data-view="history">History</button>
+      <button data-view="about">About</button>
+    </nav>
+    <button class="nav-cta" data-view="check">Start a check</button>
+    <button class="menu-btn" id="menuBtn" aria-label="Open menu" aria-expanded="false">☰</button>
+  </header>
+
+  <!-- ================= HOME ================= -->
+  <section class="page" id="page-home">
+    <div class="home-hero">
+      <div class="wrap wide hero-grid">
+        <div class="hero-copy">
+          <div class="home-badge"><i></i><span id="badgeText">Cold &amp; flu season · Good afternoon</span></div>
+          <h1 class="home-title">Smarter care.<br />Simpler decisions.<br />Better recovery.</h1>
+          <p class="home-sub">Clear, practical tools to help you decide what to take, and when to see a doctor.</p>
+          <button class="cta-amber" data-view="check">Start a check <span class="arrow">↗</span></button>
+        </div>
+        <div class="hero-visual">
+
+  <figure class="vcard a">
+    <img src="./allopathy(2).jpg" alt="Allopathy medicine">
+    <figcaption>Allopathy</figcaption>
+  </figure>
+
+  <div class="vs">VS</div>
+
+  <figure class="vcard b">
+    <img src="./ayurveda(2).jpg" alt="Ayurveda herbs">
+    <figcaption>Ayurveda</figcaption>
+  </figure>
+
+</div>
+      </div>
+      <div class="tagline">Log. Decide. Recover.</div>
+    </div>
+
+    <div class="wrap wide home-body">
+      <div class="label" style="margin-top:0">What you get</div>
+      <h2 class="page-h2">Everything you need to decide, in one place.</h2>
+      <div class="grid three feat-grid">
+        <article class="card feat"><div class="ficon">⇄</div><h3>Two tracks, one view</h3><p class="muted">OTC and Ayurvedic options side by side, each ranked on its own evidence.</p></article>
+        <article class="card feat"><div class="ficon">⚑</div><h3>Clear triage status</h3><p class="muted">Self-care, monitor closely, or see a doctor, with reasons and what to do next.</p></article>
+        <article class="card feat"><div class="ficon">↗</div><h3>Trends that matter</h3><p class="muted">Charts built from your own logs show whether you are improving or getting worse.</p></article>
+      </div>
+      <div class="showcase">
+        <img src="images/two-tracks.jpg" alt="Ayurvedic herbs and ginger on one side, tablets and a medicine bottle on the other, on a wooden table" loading="lazy" />
+        <div>
+          <div class="label" style="margin-top:0">Two tracks</div>
+          <h2 class="page-h2">Two ways of care, side by side.</h2>
+          <p class="muted">Dual Care shows OTC (allopathic) and Ayurvedic options together, each ranked on its own evidence and each checked against your age, conditions and safety rules.</p>
+          <ul class="bullets" style="margin-top:14px">
+            <li><b>Allopathic:</b> label-dose OTC medicines, with stop-after limits.</li>
+            <li><b>Ayurvedic:</b> traditional preparations, honestly graded as limited or traditional evidence.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="doctor-note cta-band">
+        <div><h3>Ready when you are.</h3><p>It takes under a minute to log how you feel.</p></div>
+        <button class="cta-amber" data-view="check">Start a check <span class="arrow">↗</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= FEATURES ================= -->
+  <section class="page hidden" id="page-features">
+    <div class="wrap wide page-pad">
+      <div class="label" style="margin-top:0">Features</div>
+      <h1 class="page-title">Built to be useful, and careful.</h1>
+      <p class="page-sub">Every feature exists to help you decide what to do next without overstating what a self-care tool can know.</p>
+      <div class="grid three feat-grid">
+        <article class="card feat"><div class="ficon">⇄</div><h3>Two tracks, one view</h3><p class="muted">See allopathic (OTC) and Ayurvedic options side by side. Each track is ranked separately, so neither is dressed up as the other.</p></article>
+        <article class="card feat"><div class="ficon">★</div><h3>Evidence badges</h3><p class="muted">Every remedy is labelled Strong, Moderate, Limited or Traditional use, so you can see what actually backs it.</p></article>
+        <article class="card feat"><div class="ficon">⚑</div><h3>Triage status</h3><p class="muted">Self-care is reasonable, monitor closely, or see a doctor. Always with the reasons and a follow-up instruction.</p></article>
+        <article class="card feat"><div class="ficon">🛡</div><h3>Safety gates</h3><p class="muted">Age, pregnancy, existing conditions, severity and duration can withhold a remedy or send you straight to a doctor.</p></article>
+        <article class="card feat"><div class="ficon">↗</div><h3>Trend insights</h3><p class="muted">Severity over time, daily symptom load and dosha balance, drawn from your own logs only.</p></article>
+        <article class="card feat"><div class="ficon">📋</div><h3>Doctor summary</h3><p class="muted">Copy a clean summary of what you have logged and for how long, ready to share with your doctor.</p></article>
+      </div>
+      <div class="doctor-note cta-band">
+        <div><h3>See it in action.</h3><p>Log a symptom and get guidance in under a minute.</p></div>
+        <button class="cta-amber" data-view="check">Start a check <span class="arrow">↗</span></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ================= ABOUT ================= -->
+  <section class="page hidden" id="page-about">
+    <div class="wrap wide page-pad">
+      <div class="label" style="margin-top:0">About</div>
+      <h1 class="page-title">Self-care guidance that knows its limits.</h1>
+      <p class="page-sub">Dual Care helps with everyday, short-lived symptoms, and is designed to tell you plainly when self-care is not enough.</p>
+
+      <h2 class="page-h2" style="margin-top:34px">How it works</h2>
+      <div class="grid three feat-grid">
+        <article class="card feat"><div class="step">1</div><h3>Log how you feel</h3><p class="muted">Pick your symptoms, rate each one, and tell us your age and any existing conditions.</p></article>
+        <article class="card feat"><div class="step">2</div><h3>Get two tracks</h3><p class="muted">Receive OTC and Ayurvedic options, filtered for safety and ranked by evidence.</p></article>
+        <article class="card feat"><div class="step">3</div><h3>Follow up</h3><p class="muted">Log again, watch your trend, and share a summary with a doctor when needed.</p></article>
+      </div>
+
+      <h2 class="page-h2" style="margin-top:34px">What it is not</h2>
+      <div class="card">
+        <p>Dual Care shares general self-care information. It does not diagnose, prescribe, or replace a doctor or a registered Ayurvedic practitioner. Dosages shown are typical adult OTC label values, so always read the pack.</p>
+        <p style="margin-top:10px">Children under 12, adults over 70, pregnancy or breastfeeding, severe symptoms, and anything lasting more than a week are always sent to a doctor instead of given home guidance.</p>
+      </div>
+
+      <div class="doctor-note"><h3>After this, go for a doctor's suggestion.</h3>
+        <p>Use Dual Care to prepare, and your doctor to decide.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= APP VIEWS (Check, Result, Insights, History) ================= -->
+  <main class="page hidden" id="page-app">
+    <div class="wrap" id="app"></div>
+  </main>
+
+  <footer>
+    <div class="wrap wide">General self-care information only. Not a diagnosis. After using this, go for a doctor's suggestion.</div>
+  </footer>
+
+  <dialog id="buyDialog"></dialog>
+  <div class="toast" id="toast"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
